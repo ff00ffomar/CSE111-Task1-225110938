@@ -1,5 +1,5 @@
 // CSE111 - Data Structures - Task 1
-// Program.cs  (for your own checking only - do not upload this one)
+// Program.cs - test driver (Main)
 
 using System;
 
